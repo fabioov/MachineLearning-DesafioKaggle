@@ -1,0 +1,15 @@
+,tipo,ausentes_%,n_unicos,descricao
+PassengerId,str,0.0,8693,"id do passageiro, formato gggg_pp (grupo_posição)"
+HomePlanet,str,2.31,3,planeta de origem
+CryoSleep,object,2.5,2,em animação suspensa durante a viagem
+Cabin,str,2.29,6560,"cabine deck/num/lado (P=bombordo, S=estibordo)"
+Destination,str,2.09,3,destino
+Age,float64,2.06,80,idade
+VIP,object,2.34,2,serviço VIP
+RoomService,float64,2.08,1273,gasto room service
+FoodCourt,float64,2.11,1507,gasto praça de alimentação
+ShoppingMall,float64,2.39,1115,gasto shopping
+Spa,float64,2.11,1327,gasto spa
+VRDeck,float64,2.16,1306,gasto deck VR
+Name,str,2.3,8473,nome
+Transported,bool,0.0,2,ALVO: foi transportado para outra dimensão

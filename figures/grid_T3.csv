@@ -1,0 +1,19 @@
+params,mean_test_score,std_test_score
+"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (64,), 'm__learning_rate_init': 0.01}",0.8089265354280167,0.005818132656904987
+"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (64,), 'm__learning_rate_init': 0.01}",0.8070856033419999,0.0050423769629633205
+"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (32,), 'm__learning_rate_init': 0.001}",0.8068553875717894,0.007787236969728645
+"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (64,), 'm__learning_rate_init': 0.01}",0.8067403127731703,0.006364027611652541
+"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (32,), 'm__learning_rate_init': 0.01}",0.8066255688394122,0.006482926718184344
+"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (64, 32), 'm__learning_rate_init': 0.001}",0.8053597460546019,0.005373716523170384
+"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (32,), 'm__learning_rate_init': 0.001}",0.8051301258411412,0.00721621134728649
+"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (64,), 'm__learning_rate_init': 0.001}",0.804899910070931,0.005682470626976327
+"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (64,), 'm__learning_rate_init': 0.001}",0.8048995792060699,0.006130465329759104
+"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (64, 32), 'm__learning_rate_init': 0.01}",0.8046690987439709,0.0060814033569116166
+"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (32,), 'm__learning_rate_init': 0.01}",0.8040948496914023,0.00863749465430048
+"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (32,), 'm__learning_rate_init': 0.001}",0.803865097131997,0.007026140873043391
+"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (64,), 'm__learning_rate_init': 0.001}",0.8035196742172234,0.005512931225017757
+"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (64, 32), 'm__learning_rate_init': 0.01}",0.8029452928187105,0.004872552612680445
+"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (64, 32), 'm__learning_rate_init': 0.001}",0.8025986787904374,0.009292277763663549
+"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (32,), 'm__learning_rate_init': 0.01}",0.8024839348566793,0.006638995124930088
+"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (64, 32), 'm__learning_rate_init': 0.01}",0.8021383795959611,0.01132237987818666
+"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (64, 32), 'm__learning_rate_init': 0.001}",0.8014486587069405,0.0058729705699621946

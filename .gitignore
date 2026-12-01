@@ -1,0 +1,13 @@
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+*.zip
+*.docx
+relatorio/
+relatorio_overleaf/
+roteiro_video/
+REGRAS_TRABALHO_FINAL.md
+ACHADOS_EDA.md

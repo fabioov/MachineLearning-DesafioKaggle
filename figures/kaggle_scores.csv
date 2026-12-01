@@ -1,0 +1,6 @@
+tecnica,arquivo,kaggle_publico,kaggle_privado,observacao
+T1: Regressão logística,sub_T1_logreg.csv,0.79401,,desafio em andamento (sem pontuação privada)
+T2: HistGradientBoosting,sub_T2_hgb.csv,0.80757,,
+T2b: Random Forest (extra),sub_T2b_rf.csv,0.79565,,
+T3: MLP,sub_T3_mlp.csv,0.80944,,
+T4: Ensemble (voting),sub_T4_ensemble.csv,0.81038,,
